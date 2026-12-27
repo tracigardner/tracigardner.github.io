@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Visual explanation of the major project feedback and revision process">
+
+    <meta name="author" content="Traci Gardner">
+
+    <title>Your Project Feedback Process</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <style>
+        :root {
+            --maroon: #861f41;
+            --orange: #c64600;
+            --teal: #508590;
+            --teal-dark: #385d65;
+            --teal-light: #edf3f4;
+            --gray: #e5e1e6;
+            --text: #1f1f1f;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 18px;
+            background-color: var(--white);
+            color: var(--text);
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 1rem;
+            line-height: 1.4;
+        }
+
+        a:link,
+        a:visited,
+        a:hover,
+        a:active {
+            color: var(--maroon);
+            text-decoration: underline;
+        }
+
+        .infographic {
+            max-width: 1100px;
+        }
+
+        .bkgd-page {
+            width: 100%;
+            margin: 0 auto;
+            border: 6px solid var(--teal-dark);
+            border-radius: 16px;
+            background-color: var(--white);
+        }
+
+        .page {
+            padding: 30px;
+            border-radius: 16px;
+            background-color: var(--white);
+        }
+
+        /* ------------------------------
+           TITLE
+        ------------------------------ */
+
+        .title-area {
+            margin-bottom: 30px;
+        }
+
+        .title-area h1 {
+            margin: 0;
+            color: var(--maroon);
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            line-height: 1;
+        }
+
+        .subtitle {
+            max-width: 850px;
+            margin: 14px 0 0 0;
+            font-size: 1.1rem;
+        }
+
+        .subtitle strong {
+            color: var(--teal-dark);
+        }
+
+        /* ------------------------------
+           WORKFLOW
+        ------------------------------ */
+
+        .workflow {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        /* ------------------------------
+           STAGES
+        ------------------------------ */
+
+        .stage {
+            padding: 22px;
+            border: 2px solid var(--teal-dark);
+            border-radius: 16px;
+            background-color: var(--teal-light);
+        }
+
+        .stage-header {
+            display: grid;
+            grid-template-columns: 64px 1fr;
+            gap: 16px;
+            align-items: center;
+            margin-bottom: 18px;
+        }
+
+        .stage-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            background-color: var(--teal);
+            color: var(--white);
+            font-size: 1.4rem;
+        }
+
+        .stage-number {
+            display: block;
+            margin-bottom: 2px;
+            color: var(--maroon);
+            font-size: .9rem;
+            font-weight: bold;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .stage h2 {
+            margin: 0 0 5px 0;
+            color: var(--teal-dark);
+            font-size: 1.45rem;
+            line-height: 1.15;
+        }
+
+        .stage-header p {
+            max-width: 850px;
+            margin: 0;
+            font-size: 0.95rem;
+        }
+
+        /* ------------------------------
+           SUBSECTION HEADINGS
+        ------------------------------ */
+
+        .stage h3 {
+            margin: 20px 0 0 0;
+            padding: 7px 10px;
+            background-color: var(--teal-dark);
+            color: var(--white);
+            font-size: 1.05rem;
+            line-height: 1.25;
+        }
+
+        /* ------------------------------
+           VISUAL TILES
+        ------------------------------ */
+
+        .stage-grid {
+            display: grid;
+            gap: 12px;
+        }
+
+        .stage-grid.three {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+
+        .stage-grid.two {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .stage-item {
+            min-width: 0;
+            padding: 15px 12px;
+            border: 1px solid var(--teal-dark);
+            border-radius: 11px;
+            background-color: var(--white);
+            text-align: center;
+        }
+
+        .stage-item i {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--maroon);
+            font-size: 1.3rem;
+        }
+
+        .stage-item strong {
+            display: block;
+            margin-bottom: 3px;
+            color: var(--teal-dark);
+            font-size: 0.9rem;
+        }
+
+        .stage-item span {
+            display: block;
+            font-size: 0.82rem;
+            line-height: 1.35;
+        }
+
+        /* ------------------------------
+           FEEDBACK BEFORE SUBMISSION
+        ------------------------------ */
+
+        .feedback-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            margin-top: 12px;
+        }
+
+        .feedback-card {
+            display: grid;
+            grid-template-columns: 38px 1fr;
+            gap: 11px;
+            align-items: start;
+            min-width: 0;
+            padding: 14px 15px;
+            border: 1px solid var(--teal-dark);
+            border-radius: 10px;
+            background-color: var(--white);
+        }
+
+        .feedback-card>i {
+            margin-top: 2px;
+            color: var(--maroon);
+            font-size: 1.2rem;
+            text-align: center;
+        }
+
+        .feedback-card strong {
+            display: block;
+            margin-bottom: 3px;
+            color: var(--teal-dark);
+            font-size: 0.9rem;
+        }
+
+        .feedback-card p {
+            margin: 0;
+            font-size: 0.85rem;
+            line-height: 1.4;
+        }
+
+        .feedback-card.ask-me {
+            grid-column: 1 / -1;
+
+        }
+
+        .feedback-card.ask-me>i {
+            color: var(--maroon);
+        }
+
+        /* ------------------------------
+           OUTCOMES
+        ------------------------------ */
+
+        .outcome-strip {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-top: 12px;
+        }
+
+        .outcome {
+            padding: 14px 16px;
+            border: 1px solid var(--teal-dark);
+            border-radius: 10px;
+            background-color: var(--white);
+        }
+
+        .outcome strong {
+            display: block;
+            margin-bottom: 4px;
+            color: var(--teal-dark);
+            font-size: 0.9rem;
+        }
+
+        .outcome span {
+            display: block;
+            font-size: 0.85rem;
+            line-height: 1.35;
+        }
+
+        /* ------------------------------
+           FOOTER
+        ------------------------------ */
+
+        .updated {
+            margin: 24px 0 0 0;
+            padding: 8px 10px;
+            background-color: var(--teal-dark);
+            color: var(--white);
+            font-size: 0.88rem;
+            font-weight: bold;
+            text-align: right;
+        }
+
+        .credit {
+            margin-top: 10px;
+            font-size: 0.8rem;
+        }
+
+        /* ------------------------------
+           RESPONSIVE
+        ------------------------------ */
+
+        @media screen and (max-width: 760px) {
+
+            body {
+                padding: 10px;
+            }
+
+            .page {
+                padding: 20px;
+            }
+
+            .title-area h1 {
+                font-size: 2.3rem;
+            }
+
+            .stage-grid.three {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .feedback-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .feedback-card.ask-me {
+                grid-column: auto;
+            }
+        }
+
+        @media screen and (max-width: 520px) {
+
+            .stage-header {
+                grid-template-columns: 1fr;
+            }
+
+            .stage-grid.three,
+            .stage-grid.two,
+            .outcome-strip {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="infographic">
+
+        <div class="bkgd-page">
+
+            <div class="page">
+
+                <!-- TITLE -->
+
+                <header class="title-area">
+
+                    <h1>
+                        Your Project Feedback Process
+                    </h1>
+
+                    <p class="subtitle">
+                        Major projects follow the same process for everyone:
+                        <strong>prepare, submit, revise if needed, and resubmit.</strong>
+                    </p>
+
+                </header>
+
+
+                <div class="workflow">
+
+                    <!-- STAGE 1 -->
+
+                    <section class="stage">
+
+                        <div class="stage-header">
+
+                            <div class="stage-icon" aria-hidden="true">
+                                <i class="fa-solid fa-toolbox"></i>
+                            </div>
+
+                            <div>
+
+                                <span class="stage-number">
+                                    Stage 1
+                                </span>
+
+                                <h2>
+                                    Before You Submit: Build, Check, and Ask
+                                </h2>
+
+                                <p>
+                                    Start by using the assignment, rubric, and examples to evaluate your work.
+                                    Then use the feedback options below if you need more help.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="stage-grid three">
+
+                            <div class="stage-item">
+
+                                <i class="fa-solid fa-list-check" aria-hidden="true"></i>
+
+                                <strong>
+                                    Assignment
+                                </strong>
+
+                            </div>
+
+
+                            <div class="stage-item">
+
+                                <i class="fa-solid fa-table-cells" aria-hidden="true"></i>
+
+                                <strong>
+                                    Rubric
+                                </strong>
+
+                            </div>
+
+
+                            <div class="stage-item">
+
+                                <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
+
+                                <strong>
+                                    Examples
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- FEEDBACK BEFORE SUBMISSION -->
+
+                        <h3>
+                            Feedback Before You Submit
+                        </h3>
+
+                        <div class="feedback-grid">
+
+                            <div class="feedback-card">
+
+                                <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i>
+
+                                <div>
+
+                                    <strong>Visit the Writing Center</strong>
+
+                                    <p>
+                                        Get feedback at any stage, from ideas and outlines to a complete draft.
+                                        Make an appointment through
+                                        <a href="https://vt.mywconline.com/" target="_blank">WCOnline</a>.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="feedback-card">
+
+                                <i class="fa-solid fa-clipboard-check" aria-hidden="true"></i>
+
+                                <div>
+
+                                    <strong>Complete the Self-Check</strong>
+
+                                    <p>Compare your draft to the project requirements
+                                        and identify areas to revise.</p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="feedback-card">
+
+                                <i class="fa-solid fa-robot" aria-hidden="true"></i>
+
+                                <div>
+
+                                    <strong>Try an AI Draft Review</strong>
+
+                                    <p>Use the Self-Check prompt to have a chatbot compare your draft with the assignment expectations.</p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="feedback-card">
+
+                                <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+
+                                <div>
+
+                                    <strong>Search HokieBot&rsquo;s Notebook</strong>
+
+                                    <p>
+                                        Ask questions about the assignment and its requirements in the
+                                        <a href="https://notebook.google.com/notebook/4abe4582-e334-4e62-bf06-ca0e098bcb22?authuser=2" target="_blank">course&rsquo;s Gemini Notebook</a>.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="feedback-card ask-me">
+
+                                <i class="fa-solid fa-comments" aria-hidden="true"></i>
+
+                                <div>
+
+                                    <strong>Ask Traci</strong>
+
+                                    <p>Ask me specific questions about the assignment or choices you&rsquo;re making. I&rsquo;ll read your project after you submit it to ensure everyone has the fair access to feedback. </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- STAGE 2 -->
+
+                    <section class="stage assessment-stage">
+
+                        <div class="stage-header">
+
+                            <div class="stage-icon" aria-hidden="true">
+                                <i class="fa-solid fa-file-circle-check"></i>
+                            </div>
+
+                            <div>
+
+                                <span class="stage-number">
+                                    Stage 2
+                                </span>
+
+                                <h2>
+                                    First Assessment: Submit Your Project
+                                </h2>
+
+                                <p>
+                                    Submit your complete project by the end of the Grace Period. I assess it using the assignment requirements and rubric.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="stage-grid three">
+
+                            <div class="stage-item">
+
+                                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+
+                                <strong>
+                                    Submit
+                                </strong>
+
+                                <span>
+                                    Turn in the complete project.
+                                </span>
+
+                            </div>
+
+
+                            <div class="stage-item">
+
+                                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+
+                                <strong>
+                                    Assessment
+                                </strong>
+
+                                <span>
+                                    I review the project using the rubric.
+                                </span>
+
+                            </div>
+
+
+                            <div class="stage-item">
+
+                                <i class="fa-solid fa-comment-dots" aria-hidden="true"></i>
+
+                                <strong>
+                                    Feedback
+                                </strong>
+
+                                <span>
+                                    You receive a grade and comments.
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <h3>
+                            Check Your Feedback and Decide What to Do Next
+                        </h3>
+
+
+                        <div class="outcome-strip">
+
+                            <div class="outcome done">
+
+                                <strong>
+                                    <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                                    Earn 90 or Higher
+                                </strong>
+
+                                <span>
+                                    You&rsquo;ve met the standard. You&rsquo;re finished.
+                                </span>
+
+                            </div>
+
+
+                            <div class="outcome revise">
+
+                                <strong>
+                                    <i class="fa-solid fa-rotate" aria-hidden="true"></i>
+                                    Earn Below 90
+                                </strong>
+
+                                <span>
+                                    Move to the revision stage.
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- STAGE 3 -->
+
+                    <section class="stage revision-stage">
+
+                        <div class="stage-header">
+
+                            <div class="stage-icon" aria-hidden="true">
+                                <i class="fa-solid fa-pen-ruler"></i>
+                            </div>
+
+                            <div>
+
+                                <span class="stage-number">
+                                    Stage 3
+                                </span>
+
+                                <h2>
+                                    Revision: Use the Feedback
+                                </h2>
+
+                                <p>
+                                    If your project earns below 90, use the first assessment
+                                    to identify what needs work and strengthen the project.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="stage-grid three">
+
+                            <div class="stage-item">
+
+                                <i class="fa-solid fa-comments" aria-hidden="true"></i>
+
+                                <strong>
+                                    Review
+                                </strong>
+
+                                <span>
+                                    Read the rubric and feedback carefully.
+                                </span>
+
+                            </div>
+
+
+                            <div class="stage-item">
+
+                                <i class="fa-solid fa-crosshairs" aria-hidden="true"></i>
+
+                                <strong>
+                                    Focus
+                                </strong>
+
+                                <span>
+                                    Identify the areas that need improvement.
+                                </span>
+
+                            </div>
+
+
+                            <div class="stage-item">
+
+                                <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i>
+
+                                <strong>
+                                    Revise
+                                </strong>
+
+                                <span>
+                                    Make meaningful changes to the project.
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- STAGE 4 -->
+
+                    <section class="stage resubmit-stage">
+
+                        <div class="stage-header">
+
+                            <div class="stage-icon" aria-hidden="true">
+                                <i class="fa-solid fa-file-arrow-up"></i>
+                            </div>
+
+                            <div>
+
+                                <span class="stage-number">
+                                    Stage 4
+                                </span>
+
+                                <h2>
+                                    Revision Submission: Resubmit
+                                </h2>
+
+                                <p>
+                                    Submit the revised project for another review before
+                                    the Revision Deadline.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="stage-grid two">
+
+                            <div class="stage-item">
+
+                                <i class="fa-solid fa-file-arrow-up" aria-hidden="true"></i>
+
+                                <strong>
+                                    Resubmit
+                                </strong>
+
+                                <span>
+                                    Turn in the improved version.
+                                </span>
+
+                            </div>
+
+
+                            <div class="stage-item">
+
+                                <i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i>
+
+                                <strong>
+                                    Continue if Needed
+                                </strong>
+
+                                <span>
+                                    You may continue revising until you earn 90
+                                    or the Revision Deadline arrives.
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+                </div>
+
+            </div>
+
+
+            <!-- LAST UPDATED -->
+
+            <p class="updated">
+
+                <time datetime="2026-09-11">
+                    Last Updated September 11, 2026&nbsp;&nbsp;&nbsp;
+                </time>
+
+            </p>
+
+        </div>
+
+
+        <!-- CREDIT -->
+
+        <p class="credit">
+            &copy; 2026 Traci Gardner. Available under a Creative Commons
+            Attribution-NonCommercial Share-Alike 4.0 International License.
+        </p>
+
+    </main>
+
+</body>
+
+<script>
+    (function () {
+        const parentOrigin = "https://www.tengrrl.com";
+
+        function sendHeight() {
+            const height = document.documentElement.scrollHeight;
+
+            window.parent.postMessage(
+                {
+                    type: "tsc-visual-resize",
+                    height: height
+                },
+                parentOrigin
+            );
+        }
+
+        window.addEventListener("load", sendHeight);
+
+        const resizeObserver = new ResizeObserver(sendHeight);
+        resizeObserver.observe(document.documentElement);
+    })();
+</script>
+
+</html>

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Infographics, Fall 2026</title>
+  <link href="https://tracigardner.github.io/TechComm/-css/ptw.css" rel="stylesheet" type="text/css">
+  <link rel="stylesheet" href="https://tracigardner.github.io/TechComm/-css/infographics-shared.css">
+  <style>
+    .infographic-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .4rem;
+      margin: 1rem 0 1.25rem;
+      border-bottom: 2px solid var(--smoke-dark);
+    }
+
+    .infographic-tab {
+      font: inherit;
+      cursor: pointer;
+      padding: .7rem 1.15rem;
+      border: 1px solid var(--smoke-dark);
+      border-bottom: 0;
+      border-radius: .4rem .4rem 0 0;
+      background: var(--smoke-light);
+      color: var(--smoke-darker);
+    }
+
+    .infographic-tab[aria-selected="true"] {
+      background: var(--maroon);
+      color: white;
+      border-color: var(--maroon);
+      font-weight: bold;
+    }
+
+    .infographic-tab:focus-visible {
+      outline: 3px solid var(--teal);
+      outline-offset: 3px;
+    }
+
+    .infographic-panel[hidden],
+    #infographic-source[hidden] {
+      display: none;
+    }
+
+    .infographic-panel ul {
+      padding-left: 1.5rem;
+      list-style-position: inside;
+    }
+
+    .infographic-panel li {
+      margin-bottom: .5rem;
+    }
+
+    .infographic-panel li a {
+      display: inline-block;
+      padding: .25rem 0;
+    }
+
+    .alphabetical-group {
+      margin-bottom: 1.5rem;
+    }
+
+    .alphabetical-group h2 {
+      font-size: 2rem;
+      margin-bottom: .5rem;
+      font-weight: bold;
+      color: var(--maroon);
+    }
+
+    .topic-group {
+      margin-bottom: 1.5rem;
+    }
+
+    .topic-group h2 {
+      font-size: 2rem;
+      margin-bottom: .5rem;
+      font-weight: bold;
+      color: var(--maroon);
+    }
+  </style>
+</head>
+
+<body>
+  <h1 id="infographic-page-title">All Infographics, Fall 2026</h1>
+  <div class="infographic-tabs" role="tablist" aria-label="Choose how to browse infographics">
+
+    <button class="infographic-tab" type="button" role="tab" id="tab-alphabetical" aria-controls="panel-alphabetical" aria-selected="true" tabindex="0">Alphabetical</button>
+    <button class="infographic-tab" type="button" role="tab" id="tab-topic" aria-controls="panel-topic" aria-selected="false" tabindex="-1">By Topic</button>
+  </div>
+
+  <section class="infographic-panel" id="panel-alphabetical" role="tabpanel" aria-labelledby="tab-alphabetical" tabindex="0">
+    <ul id="alphabetical-list" class="skipline"></ul>
+  </section>
+  <section class="infographic-panel" id="panel-topic" role="tabpanel" aria-labelledby="tab-topic" tabindex="0" hidden>
+    <div id="topic-groups"></div>
+  </section>
+
+  <!-- MASTER LIST: Edit each infographic here only. Separate multiple topics with commas.
+       href = public/website URL; 
+       data-canvas-url = Canvas destination.
+ -->
+
+  <ul id="infographic-source" hidden>
+    <li><a href="https://tracigardner.github.io/TechComm/writing-strategies/academic-v-techwtg-infographic.html" target="_blank" rel="noopener noreferrer" data-topics="Writing Strategies, Workplace Communication" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/academic-writing-vs-technical-communication">Academic Writing vs. Technical Communication</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/semester/2026-08-Fall/tengrrls-dos-donts.html" target="_blank" rel="noopener noreferrer" data-topics="Writing Strategies, Workplace Communication" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/tengrrls-dos-and-donts-for-workplace-writing">Tengrrl&rsquo;s Do&rsquo;s &amp; Don&rsquo;ts for Workplace Writing</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/assignments/correspondence/subj-vs-obj-writing.html" target="_blank" rel="noopener noreferrer" data-topics="Writing Strategies, Research and Evidence" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/subjective-writing-vs-objective-writing">Subjective Writing vs. Objective Writing</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/correspondence/memo-vs-letter-infographic.html" target="_blank" rel="noopener noreferrer" data-topics="Correspondence, Document Design" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/memos-vs-letters-infographic">Memos vs. Letters Infographic</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/document-design/visual-hierarchy.html" target="_blank" rel="noopener noreferrer" data-topics="Document Design, Usability and Accessibility" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/what-gets-read-first">What Gets Read First?</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/assignments/user-doc/definition-to-learning-aid.html" target="_blank" rel="noopener noreferrer" data-topics="User Documentation, Writing Strategies" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/from-definition-to-learning-aid">From Definition to Learning Aid</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/document-design/fit-on-one-page.html" target="_blank" rel="noopener noreferrer" data-topics="User Documentation, Document Design" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/fit-it-on-one-page-plan-before-you-shrink">Fit It on One Page: Plan Before You Shrink</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/writing-strategies/revision-and-editing/5-second-test.html" target="_blank" rel="noopener noreferrer" data-topics="User Documentation, Usability and Accessibility" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/the-5-second-test">The 5-Second Test</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/assignments/proposal/gantt-chart-infographic.html" target="_blank" rel="noopener noreferrer" data-topics="Proposals and Planning, Recommendation Reports" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/gantt-charts-show-the-work-not-just-the-dates">Gantt Charts: Show the Work, Not Just the Dates</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/assignments/proposal/proposal-recommendation-journey.html" target="_blank" rel="noopener noreferrer" data-topics="Proposals and Planning, Recommendation Reports" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/from-proposal-to-recommendation-report">From Proposal to Recommendation Report</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/research/evidence-toolbox/evidence-toolbox-index.html" target="_blank" rel="noopener noreferrer" data-topics="Research and Evidence, Usability and Accessibility" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/evidence-toolbox-for-document-analysis">Evidence Toolbox for Document Analysis</a></li>
+    <li><a href="https://tracigardner.github.io/TechComm/research/evidence-toolbox/evidence-toolbox-doc-usability.html" target="_blank" rel="noopener noreferrer" data-topics="Research and Evidence, Usability and Accessibility" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/evidence-toolbox-word-document-resources-for-accessibility">Evidence Toolbox: Word Document Resources for Accessibility</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/research/evidence-toolbox/evidence-toolbox-doc-plain-language.html" target="_blank" rel="noopener noreferrer" data-topics="Research and Evidence, Writing Strategies" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/evidence-toolbox-word-document-resources-for-plain-language">Evidence Toolbox: Word Document Resources for Plain Language</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/research/evidence-toolbox/evidence-toolbox-doc-usability.html" target="_blank" rel="noopener noreferrer" data-topics="Research and Evidence, Usability and Accessibility" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/evidence-toolbox-word-document-resources-for-usability">Evidence Toolbox: Word Document Resources for Usability</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/document-design/heading-design-infographic.html" target="_blank" rel="noopener noreferrer" data-topics="Document Design, Usability and Accessibility" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/headings-a-roadmap-for-your-reader">Headings: A Roadmap for Your Reader</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/correspondence/letter-format-annotated.html" target="_blank" rel="noopener noreferrer" data-topics="Correspondence, Document Design" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/annotated-letter-format">Annotated Letter Format</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/correspondence/memo-format-annotated.html" target="_blank" rel="noopener noreferrer" data-topics="Correspondence, Document Design" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/annotated-memo-format">Annotated Memo Format</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/assignments/recommendation/individual/report-title-infographic.html" target="_blank" rel="noopener noreferrer" data-topics="Recommendation Reports, Writing Strategies" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/build-a-better-report-title">Build a Better Report Title</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/document-design/page-numbering-infographic.html" target="_blank" rel="noopener noreferrer" data-topics="Document Design, Recommendation Reports" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/page-numbers-follow-the-report-roadmap">Page Numbers: Follow the Report Roadmap</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/assignments/recommendation/infographics/anatomy-of-a-recommendation-report.html" target="_blank" rel="noopener noreferrer" data-topics="Recommendation Reports" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/anatomy-of-a-recommendation-report">Anatomy of a Recommendation Report</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/assignments/recommendation/individual/outline/formal-outline-infographic.html" target="_blank" rel="noopener noreferrer" data-topics="Recommendation Reports, Writing Strategies" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/build-a-formal-outline">Build a Formal Outline</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/assignments/recommendation/infographics/five-sections-five-questions.html" target="_blank" rel="noopener noreferrer" data-topics="Recommendation Reports, Writing Strategies" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/five-sections-five-questions">Five Sections, Five Answers</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/document-design/integrating-visual-evidence.html" target="_blank" rel="noopener noreferrer" data-topics="Document Design, Research and Evidence" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/integrating-visual-evidence">Integrating Visual Evidence</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/research/integrating-sources.html" target="_blank" rel="noopener noreferrer" data-topics="Research and Evidence, Writing Strategies" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/integrating-sources">Integrating Sources</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/writing-strategies/revision-and-editing/redlight-greenlight-userdoc.html" target="_blank" rel="noopener noreferrer" data-topics="User Documentation, Revision and Editing" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/red-light-green-light-is-your-user-document-ready">Red Light, Green Light: Is Your User Document Ready?</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/writing-strategies/revision-and-editing/redlight-greenlight-recommendation.html" target="_blank" rel="noopener noreferrer" data-topics="Recommendation Reports, Revision and Editing" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/red-light-green-light-is-your-recommendation-report-ready">Red Light, Green Light: Is Your Recommendation Report Ready?</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/writing-strategies/revision-and-editing/redlight-greenlight-outline.html" target="_blank" rel="noopener noreferrer" data-topics="Writing Strategies, Revision and Editing" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/red-light-green-light-is-your-outline-ready">Red Light, Green Light: Is Your Outline Ready?</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/writing-strategies/revision-and-editing/redlight-greenlight-proposal.html" target="_blank" rel="noopener noreferrer" data-topics="Proposals and Planning, Revision and Editing" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/red-light-green-light-is-your-proposal-ready">Red Light, Green Light: Is Your Proposal Ready?</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/document-design/page-breaks-proximity-infographic.html" target="_blank" rel="noopener noreferrer" data-topics="Document Design, Usability and Accessibility" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/keep-it-together-page-breaks-and-the-design-principle-of-proximity">Keep It Together: Page Breaks &amp; the Design Principle of Proximity</a></li>
+
+    <li><a href="https://tracigardner.github.io/TechComm/assignments/recommendation/infographics/rec-report-page-order.html" target="_blank" rel="noopener noreferrer" data-topics="Document Design, Recommendation Reports" data-canvas-url="https://canvas.vt.edu/courses/235156/pages/recommendation-report-put-the-pages-in-order">Recommendation Report: Put the Pages in Order</a></li>
+
+
+
+
+
+  </ul>
+  <p style="width: 96%; margin: 42px 0 0; padding: 2px 12px; font-size: clamp(0.9rem, 2vw, 14pt); color: var(--white); background-color: var(--teal-dark); font-weight: bold; text-align: right;"><time datetime="2026-11-03">Last Updated November 3, 2026&nbsp;&nbsp;&nbsp;</time></p>
+
+
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const inCanvas = new URLSearchParams(window.location.search).get("context") === "canvas";
+      if (inCanvas) document.getElementById("infographic-page-title").hidden = true;
+      const sourceLinks = [...document.querySelectorAll("#infographic-source a")];
+      const alphabeticalList = document.getElementById("alphabetical-list");
+      const topicGroups = document.getElementById("topic-groups");
+      const collator = new Intl.Collator(undefined, { sensitivity: "base", numeric: true });
+
+      // Clone a link from the single source list; apply Canvas navigation when requested.
+      function makeLink(source) {
+        const link = source.cloneNode(true);
+        if (inCanvas && link.dataset.canvasUrl && link.dataset.canvasUrl !== "#") {
+          link.href = link.dataset.canvasUrl;
+          link.target = "_top";
+          link.removeAttribute("rel");
+        }
+        return link;
+      }
+      function addListItem(list, source) {
+        const li = document.createElement("li");
+        li.appendChild(makeLink(source));
+        list.appendChild(li);
+      }
+
+      const sortedLinks = sourceLinks.sort((a, b) =>
+        collator.compare(a.textContent.trim(), b.textContent.trim())
+      );
+
+      // Alphabetical groups, three letters per heading
+      const letterGroups = [
+        "ABC", "DEF", "GHI", "JKL", "MNO",
+        "PQR", "STU", "VWX", "YZ"
+      ];
+
+      letterGroups.forEach(group => {
+        const matchingLinks = sortedLinks.filter(link => {
+          const firstLetter = link.textContent.trim().charAt(0).toUpperCase();
+          return group.includes(firstLetter);
+        });
+
+        // Skip groups with no matching infographics
+        if (matchingLinks.length === 0) return;
+
+        const heading = document.createElement("h2");
+        heading.textContent = group;
+
+        const list = document.createElement("ul");
+        list.className = "skipline";
+
+        matchingLinks.forEach(link => addListItem(list, link));
+
+        const section = document.createElement("section");
+        section.className = "alphabetical-group";
+        section.append(heading, list);
+
+        alphabeticalList.appendChild(section);
+      });
+
+
+      /*
+            const sortedLinks = sourceLinks.sort((a, b) => collator.compare(a.textContent.trim(), b.textContent.trim()));
+            sortedLinks.forEach(link => addListItem(alphabeticalList, link));
+      */
+      const groups = new Map();
+      sortedLinks.forEach(link => {
+        const assignedTopics = (link.dataset.topics || "Other").split(",").map(t => t.trim()).filter(Boolean);
+        [...new Set(assignedTopics)].forEach(topic => {
+          if (!groups.has(topic)) groups.set(topic, []);
+          groups.get(topic).push(link);
+        });
+      });
+      [...groups.keys()].sort(collator.compare).forEach(topic => {
+        const section = document.createElement("section");
+        section.className = "topic-group";
+        const heading = document.createElement("h2");
+        heading.textContent = topic;
+        const list = document.createElement("ul");
+        list.className = "skipline";
+        groups.get(topic).forEach(link => addListItem(list, link));
+        section.append(heading, list);
+        topicGroups.appendChild(section);
+      });
+
+      const tabs = [...document.querySelectorAll('[role="tab"]')];
+      function activateTab(tab, moveFocus = false) {
+        tabs.forEach(t => {
+          const active = t === tab;
+          t.setAttribute("aria-selected", String(active));
+          t.tabIndex = active ? 0 : -1;
+          document.getElementById(t.getAttribute("aria-controls")).hidden = !active;
+        });
+        if (moveFocus) tab.focus();
+      }
+      tabs.forEach((tab, index) => {
+        tab.addEventListener("click", () => activateTab(tab));
+        tab.addEventListener("keydown", event => {
+          let next;
+          if (event.key === "ArrowRight") next = (index + 1) % tabs.length;
+          else if (event.key === "ArrowLeft") next = (index - 1 + tabs.length) % tabs.length;
+          else if (event.key === "Home") next = 0;
+          else if (event.key === "End") next = tabs.length - 1;
+          else return;
+          event.preventDefault();
+          activateTab(tabs[next], true);
+        });
+      });
+    });
+  </script>
+</body>
+
+</html>
