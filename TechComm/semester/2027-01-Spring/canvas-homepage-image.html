@@ -4,62 +4,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Seasonal Photo</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+    </style>
 </head>
 
 <body>
-    <!DOCTYPE html>
-    <html lang="en">
 
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Seasonal Photo</title>
+    <img id="seasonal-photo" src="default.jpg" alt="">
 
-        <style>
-            body {
-                margin: 0;
-                padding: 0;
-            }
+    <script>
+        const today = new Date();
+        const date = (today.getMonth() + 1) * 100
+            + today.getDate();
 
-            img {
-                display: block;
-                width: 100%;
-                height: auto;
-            }
-        </style>
-    </head>
+        const photo = document.getElementById("seasonal-photo");
 
-    <body>
+        // January 1 through March 5
+        if (date >= 101 && date <= 305) {
+            photo.src = "https://tracigardner.github.io/TechComm/-images/campus-images/RS225931_20260128_Campus_Snow_LH_0015-resized.jpg";
+        }
 
-        <img id="seasonal-photo" src="default.jpg" alt="">
+        // March 6 through May 18
+        else if (date >= 306 && date <= 518) {
+            photo.src = "https://tracigardner.github.io/TechComm/-images/campus-images/RS168577_Burruss-6-resized.jpg";
+        }
 
-        <script>
-            const today = new Date();
-            const date = (today.getMonth() + 1) * 100
-                + today.getDate();
+        // All other dates
+        else {
+            photo.src = "https://tracigardner.github.io/TechComm/-images/campus-images/RS168577_Burruss-6-resized.jpg";
+        }
+    </script>
 
-            const photo = document.getElementById("seasonal-photo");
-
-            // January 1 through March 5
-            if (date >= 101 && date <= 305) {
-                photo.src = "https://tracigardner.github.io/TechComm/-images/campus-images/RS225931_20260128_Campus_Snow_LH_0015-resized.jpg";
-            }
-
-            // March 6 through May 18
-            else if (date >= 306 && date <= 518) {
-                photo.src = "spring.jpg";
-            }
-
-            // All other dates
-            else {
-                photo.src = "default.jpg";
-            }
-        </script>
-
-    </body>
-
-    </html>
 </body>
 
 </html>
