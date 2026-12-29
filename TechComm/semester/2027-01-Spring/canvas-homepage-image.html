@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Seasonal Photo</title>
+
+        <style>
+            body {
+                margin: 0;
+                padding: 0;
+            }
+
+            img {
+                display: block;
+                width: 100%;
+                height: auto;
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <img id="seasonal-photo" src="default.jpg" alt="">
+
+        <script>
+            const today = new Date();
+            const date = (today.getMonth() + 1) * 100
+                + today.getDate();
+
+            const photo = document.getElementById("seasonal-photo");
+
+            // January 1 through March 5
+            if (date >= 101 && date <= 305) {
+                photo.src = "https://tracigardner.github.io/TechComm/-images/campus-images/RS225931_20260128_Campus_Snow_LH_0015-resized.jpg";
+            }
+
+            // March 6 through May 18
+            else if (date >= 306 && date <= 518) {
+                photo.src = "spring.jpg";
+            }
+
+            // All other dates
+            else {
+                photo.src = "default.jpg";
+            }
+        </script>
+
+    </body>
+
+    </html>
+</body>
+
+</html>
